@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "FreightForwarding.Application": {
+      "commandName": "Project"
+    },
+    "Profile 1": {
+      "commandName": "Project"
+    },
+    "Profile 2": {
+      "commandName": "Project"
+    },
+    "Profile 3": {
+      "commandName": "Executable"
+    }
+  }
+}
