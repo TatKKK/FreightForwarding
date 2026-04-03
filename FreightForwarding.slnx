@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FreightForwarding.Application/FreightForwarding.Application.csproj" />
+  <Project Path="FreightForwarding.Domain/FreightForwarding.Domain.csproj" />
+  <Project Path="FreightForwarding.Infrastructure/FreightForwarding.Infrastructure.csproj" />
+  <Project Path="FreightForwarding.WebAPI/FreightForwarding.WebAPI.csproj" />
+</Solution>
